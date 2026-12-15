@@ -25,6 +25,10 @@ resources:
         - task_key: notebook_task
           notebook_task:
             notebook_path: ../src/bake_house_refresh.ipynb
+      
+            base_parameters:
+              catalog: "{{job.parameters.catalog}}"
+              schema: "{{job.parameters.schema}}"
 
       environments:
         - environment_key: default
